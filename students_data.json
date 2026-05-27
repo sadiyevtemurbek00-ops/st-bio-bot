@@ -1,0 +1,73 @@
+{
+  "exported": "2026-05-25T20:42:00.070Z",
+  "school": "ALC O'quv Markazi",
+  "subject": "Biologiya",
+  "teacher": "Sadiyev Temurbek",
+  "totalStudents": 1,
+  "students": [
+    {
+      "rank": 1,
+      "id": 1779592720763,
+      "name": "Tolibjonov Samir",
+      "sinf": "11-sinf",
+      "avg": 68,
+      "stars": 3,
+      "sessions": 5,
+      "lastSeen": "Bugun",
+      "history": [
+        {
+          "date": "26/05/2026",
+          "time": "01:31",
+          "topic": "Fotosintez jarayoni",
+          "pct": 80,
+          "ok": 4,
+          "no": 1,
+          "grade": "Yaxshi"
+        },
+        {
+          "date": "26/05/2026",
+          "time": "01:25",
+          "topic": "Fotosintez jarayoni",
+          "pct": 20,
+          "ok": 1,
+          "no": 4,
+          "grade": "Qoniqarsiz"
+        },
+        {
+          "date": "26/05/2026",
+          "time": "01:13",
+          "topic": "Fotosintez jarayoni",
+          "pct": 60,
+          "ok": 3,
+          "no": 2,
+          "grade": "Qoniqarli"
+        },
+        {
+          "date": "24/05/2026",
+          "time": "11:41",
+          "topic": "Fotosintez jarayoni",
+          "pct": 100,
+          "ok": 5,
+          "no": 0,
+          "grade": "Ajoyib"
+        },
+        {
+          "date": "24/05/2026",
+          "time": "11:38",
+          "topic": "Fotosintez jarayoni",
+          "pct": 80,
+          "ok": 4,
+          "no": 1,
+          "grade": "Yaxshi"
+        }
+      ]
+    }
+  ],
+  "topicStats": [
+    {
+      "topic": "Fotosintez jarayoni",
+      "avg": 76,
+      "sessions": 11
+    }
+  ]
+}
